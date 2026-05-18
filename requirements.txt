@@ -1,0 +1,14 @@
+discord.py
+psutil
+flask
+aiohttp
+requests
+python-dotenv
+colorama
+PyNaCl
+uvloop
+quart
+jinja2
+werkzeug
+gunicorn
+asyncio
