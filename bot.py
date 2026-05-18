@@ -22,10 +22,10 @@ from pathlib import Path
 #  CONFIG
 # ============================================================
 
-TOKEN = 'SEU_TOKEN_AQUI'
+TOKEN = os.getenv("TOKEN")
 OWNER_ID = 1363187814262509758
 
-DATA_FILE = 'hospedagens.json'
+DATA_FILE = 'hospeda.json'
 CONFIGS_FILE = 'configs.json'
 PROJETOS_DIR = 'projetos'
 
